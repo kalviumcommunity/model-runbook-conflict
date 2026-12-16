@@ -1,2 +1,5 @@
 Support runbook
-Escalation: contact team inbox.
+Escalation: contact support lead.
+Merge escalation:record the error message.
+Ticket escalation: record the ticket number.
+
