@@ -1,3 +1,5 @@
 Support runbook
-Escalation: contact duty engineer.
-Before escalation: record the error message.
+Escalation: contact support lead.
+Merge escalation:record the error message.
+Ticket escalation: record the ticket number.
+
